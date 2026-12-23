@@ -1,4 +1,4 @@
-AI Assistance Declaration: I used ChatGPT for documentation structure and writing assistance. Prompts used: See AI_Appendix.md. I verified outputs using [insert actual verification methods]. All final calculations are done by myself. I am responsible for the accuracy and originality of this work.
+AI Assistance Declaration: I used ChatGPT for documentation structure and writing assistance. Prompts used: See AI_Appendix.md. I verified outputs using  reviewing the Markdown formatting and previewing the documentation on GitHub. All final calculations are done by myself. I am responsible for the accuracy and originality of this work.
 
 # Synthetic Sales Data Analysis in R
 
