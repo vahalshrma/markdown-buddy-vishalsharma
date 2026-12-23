@@ -1,1 +1,58 @@
 
+---
+title: "Synthetic Sales Data Analysis"
+author: "Vishal Sharma"
+output: html_document
+---
+
+# Introduction
+
+This project demonstrates basic sales data analysis
+using R and synthetic data.
+
+# Create Dataset
+
+```{r}
+sales <- data.frame(
+  Product = c("A", "B", "C", "D", "E"),
+  Sales = c(1200, 1500, 1800, 2100, 2500)
+)
+
+print(sales)
+```
+
+# Descriptive Statistics
+
+Calculate total, average, minimum and maximum sales.
+
+```{r}
+sum(sales$Sales)
+mean(sales$Sales)
+min(sales$Sales)
+max(sales$Sales)
+summary(sales$Sales)
+```
+
+# Data Visualization
+
+Create a bar chart to compare product sales.
+
+```{r}
+barplot(sales$Sales,
+        names.arg = sales$Product,
+        col = "steelblue",
+        main = "Sales by Product",
+        xlab = "Product",
+        ylab = "Sales")
+```
+
+# Conclusion
+
+This analysis demonstrates how R can be used to
+summarize sales data and visualize product performance.
+
+# AI Assistance Declaration
+
+ChatGPT assisted with documentation and code examples.
+The code and results must be reviewed and validated
+before final submission.
